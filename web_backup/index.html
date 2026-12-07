@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>PEPE ANGEL BOOKS AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 PEPE ANGEL BOOKS AI</h1>
+    <p>Tu biblioteca inteligente</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>Bienvenido a tu biblioteca</h2>
+        <p>Lee, escucha y descubre nuevos conocimientos.</p>
+    </section>
+
+    <section class="modules">
+        <button onclick="document.getElementById('book').click()">
+            📖 Abrir libro EPUB
+        </button>
+
+        <input type="file" id="book" accept=".epub"
+        onchange="openBook(event)" hidden>
+
+        <button onclick="readBook()">🔊 Leer en voz alta</button>
+
+        <button onclick="stopReading()">⏹ Detener lectura</button>
+
+        <button onclick="summarize()">
+            🤖 Asistente IA
+        </button>
+    </section>
+
+    <section class="reader">
+        <h2 id="bookTitle">Mi lector de libros</h2>
+        <div id="viewer">
+            Selecciona un libro EPUB para comenzar.
+        </div>
+    </section>
+</main>
+
+<footer>
+    PEPE-ANGEL-BOOKS-AI © 2026
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/epubjs/dist/epub.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
